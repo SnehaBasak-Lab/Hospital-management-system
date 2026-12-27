@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hospital Management System</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Hospital Management System</h1>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Register Patient</h2>
+
+<input type="text" id="name" placeholder="Patient Name">
+
+<input type="text" id="contact" placeholder="Contact Number">
+
+<select id="consultation">
+<option>General Physician</option>
+<option>Cardiology</option>
+<option>Dermatology</option>
+<option>Orthopedic</option>
+</select>
+
+<button onclick="registerPatient()">
+Register Patient
+</button>
+
+<p id="doctorSuggestion"></p>
+
+</div>
+
+<div class="card">
+<h2>Book Appointment</h2>
+
+<select id="patientSelect"></select>
+
+<input type="date" id="appointmentDate">
+
+<input type="time" id="appointmentTime">
+
+<button onclick="bookAppointment()">
+Book Appointment
+</button>
+
+<p id="appointmentMessage"></p>
+
+</div>
+
+<div class="card">
+<h2>Prescription</h2>
+
+<select id="prescriptionPatient"></select>
+
+<textarea id="diagnosis"
+placeholder="Diagnosis"></textarea>
+
+<textarea id="medicine"
+placeholder="Medicines"></textarea>
+
+<label for="followup">Follow-up date (optional)</label>
+<input type="date" id="followup">
+
+<button onclick="savePrescription()">
+Save Prescription
+</button>
+
+<p id="prescriptionMessage"></p>
+
+</div>
+
+<div class="card">
+<h2>Patient Records</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Contact</th>
+<th>Consultation</th>
+<th>Doctor</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="patientTable"></tbody>
+
+</table>
+</div>
+</div>
+
+<div class="card">
+<h2>Appointments</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Patient</th>
+<th>Doctor</th>
+<th>Date</th>
+<th>Time</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="appointmentTable"></tbody>
+
+</table>
+</div>
+</div>
+
+<div class="card">
+<h2>Prescriptions</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Patient</th>
+<th>Diagnosis</th>
+<th>Medicines</th>
+<th>Follow-up</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="prescriptionTable"></tbody>
+
+</table>
+</div>
+</div>
+
+<div class="card">
+<h2>Follow-Up Reminders</h2>
+<div id="reminders"></div>
+</div>
+
+</div>
+
+<footer>
+Client-side prototype: data is saved only in this browser. Not for real medical use.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
